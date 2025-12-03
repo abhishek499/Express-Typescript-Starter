@@ -2,11 +2,12 @@
   "name": "expresstypescripttemplate",
   "version": "1.0.0",
   "description": "",
-  "type": "module",
+  "type": "commonjs",
   "main": "index.js",
   "scripts": {
     "start": "ts-node src/server.ts",
-    "dev": "nodemon src/server.ts"
+    "dev": "nodemon src/server.ts",
+    "migrate": "npx prisma --config ./src/prisma.config.ts migrate dev --name "
   },
   "keywords": [],
   "author": "",
