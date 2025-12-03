@@ -2,19 +2,22 @@
   "name": "expresstypescripttemplate",
   "version": "1.0.0",
   "description": "",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "jest && echo \"\n🎉 All tests passed! Your assignment is completed ✅\""
+    "start": "ts-node src/server.ts",
+    "dev": "nodemon src/server.ts"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@prisma/client": "^7.0.1",
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
     "mongodb": "^7.0.0",
     "mysql2": "^3.15.3",
+    "prisma": "^7.0.1",
     "sequelize": "^6.37.7",
     "uuid": "^13.0.0",
     "winston": "^3.18.3",
